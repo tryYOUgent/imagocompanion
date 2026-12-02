@@ -26,8 +26,8 @@ tailwind.config = {
 
 
 <!-- SEO Meta Tags -->
-<title>IMAGO Companion | IMAGO Platform for Therapists &amp; Presenters</title>
-<meta name="description" content="An IMAGO platform for therapists and workshop presenters that helps couples move from reflection into meaningful dialogue." />
+<title>IMAGO Companion — Guided Tools for Meaningful Dialogue</title>
+<meta name="description" content="IMAGO Companion helps couples move from reflection into meaningful dialogue, extending the work of IMAGO therapy and workshops with guided reflections and a living record of growth." />
 <meta name="keywords" content="IMAGO platform for therapists" />
 <meta property="og:title" content="IMAGO Companion | IMAGO Platform for Therapists &amp; Presenters" />
 <meta property="og:description" content="An IMAGO platform for therapists and workshop presenters that helps couples move from reflection into meaningful dialogue." />
@@ -37,10 +37,9 @@ tailwind.config = {
 <meta name="twitter:title" content="IMAGO Companion | IMAGO Platform for Therapists &amp; Presenters" />
 <meta name="twitter:description" content="An IMAGO platform for therapists and workshop presenters that helps couples move from reflection into meaningful dialogue." />
 <meta name="twitter:image" content="https://paymegpt.com/objects/quick-uploads/189/e7bebdbc85846acf.png" />
-<link rel="icon" href="/objects/quick-uploads/189/c50b0d2193cf36b6.png" />
-<link rel="icon" type="image/png" sizes="32x32" href="/objects/quick-uploads/189/c50b0d2193cf36b6.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="/objects/quick-uploads/189/c50b0d2193cf36b6.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="/objects/quick-uploads/189/c50b0d2193cf36b6.png" />
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
 <script data-lp-token-hydrate>
 (function(){try{
@@ -243,7 +242,7 @@ tailwind.config = {
       overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
       function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
       var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
-      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
       document.body.appendChild(overlay);
       var pBtn=document.getElementById('lp-pay-success-btn');
       if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
@@ -320,7 +319,7 @@ tailwind.config = {
       overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
       function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
       var subTxt=successSubtext||'Thank you for your order.';
-      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
       document.body.appendChild(overlay);
       var cBtn=document.getElementById('lp-cart-success-btn');
       if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
@@ -328,13 +327,17 @@ tailwind.config = {
   });
 })();
 </script>
+<script data-widget-config>
+  window.WidgetConfig = {"widgetId":"1699602","launcherType":"tab","primaryColor":"#36D6B5","tabPosition":"right","tabLabel":"Chat","customFooterText":"Powered by YOUgent"};
+</script>
+<script src="https://app.tryyougent.com/widget.js" data-widget="1699602" async></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-cream text-charcoal antialiased">
 
 <nav data-section="navbar" class="sticky top-0 z-50 bg-cream/90 backdrop-blur border-b border-black/5">
   <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
-    <a href="/" class="flex items-center"><img src="https://paymegpt.com/objects/quick-uploads/189/e7bebdbc85846acf.png" alt="IMAGO Companion" class="w-[112px] h-auto object-contain"></a>
+    <a href="/" class="flex items-center"><img src="https://app.tryyougent.com/objects/quick-uploads/189/e7bebdbc85846acf.png" alt="IMAGO Companion" class="w-[112px] h-auto object-contain"></a>
     <div class="hidden lg:flex items-center gap-10">
       <div class="relative group">
         <button class="flex items-center gap-1 text-[15px] text-ink hover:text-charcoal transition" aria-haspopup="true">
@@ -417,7 +420,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-24 lg:pt-24 lg:pb-28 grid lg:grid-cols-2 gap-16 items-center relative">
     <div class="fade-up">
       <div class="mb-5">
-        <img src="https://app.tryyougent.com/objects/quick-uploads/189/9c1c846914200774.png" alt="IMAGO Relationships" class="w-[120px] sm:w-[135px] lg:w-[145px] h-auto object-contain">
+        <img src="https://app.tryyougent.com/objects/quick-uploads/189/6ac52fb7efb2ca75.jpg" alt="IMAGO Relationships" class="w-[120px] sm:w-[135px] lg:w-[145px] h-auto object-contain">
       </div>
       <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] text-charcoal font-medium">Guided tools that help couples go deeper with IMAGO.</h1>
       <p class="mt-6 text-lg text-ink max-w-xl leading-relaxed">IMAGO Companion gives therapists and workshop presenters a structured way for couples to reflect, recognize relationship patterns, organize what they are learning, and prepare for meaningful dialogue.</p>
@@ -427,7 +430,7 @@ tailwind.config = {
       </div>
     </div>
     <div class="relative fade-up flex items-center justify-center" style="animation-delay:.15s">
-      <img src="https://paymegpt.com/objects/quick-uploads/189/e7bebdbc85846acf.png" alt="IMAGO Companion" class="w-full max-w-[420px] h-auto object-contain mx-auto">
+      <img src="https://app.tryyougent.com/objects/quick-uploads/189/e7bebdbc85846acf.png" alt="IMAGO Companion" class="w-full max-w-[420px] h-auto object-contain mx-auto">
     </div>
   </div>
 </header>
@@ -823,7 +826,7 @@ tailwind.config = {
     </div>
     <div class="flex justify-center mb-8">
       <div class="bg-cream/95 rounded-2xl px-5 py-4 shadow-soft">
-        <img src="https://app.tryyougent.com/objects/quick-uploads/189/9c1c846914200774.png" alt="IMAGO Relationships" class="w-[120px] sm:w-[135px] lg:w-[145px] h-auto object-contain mx-auto">
+        <img src="https://app.tryyougent.com/objects/quick-uploads/189/6ac52fb7efb2ca75.jpg" alt="IMAGO Relationships" class="w-[120px] sm:w-[135px] lg:w-[145px] h-auto object-contain mx-auto">
       </div>
     </div>
     <div class="flex flex-col items-center gap-2">
